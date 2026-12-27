@@ -36,57 +36,32 @@ Management program is responsible for starting and handling multiple instances o
 - `Space` - Shoot
 - `Esc` - Exit game
 
-## Development roadmap
-### Phase 0.0
-- [x] Window creation
-- [x] Game loop tick and render tick separation
-- [x] Game loop timing
-- [x] Game loop exit
+## Bachelor's Thesis
+This repository contains the source code developed for the bachelor's thesis at the University of Zagreb, Faculty of Electrical Engineering and Computing (FER), June 2024 (Thesis No. 1329).
 
-### Phase 1.0
-- [x] Add player
-- [x] Player movement
-- [x] Screen wrapping
+- **Title (English):** *Development of an agent for Asteroids video game based on a neural network trained with a genetic algorithm*
+- **Original Title (Croatian):** *Razvoj agenta za video igru Asteroids temeljenog na neuronskoj mreži treniranoj genetskim algoritmom*
+- **Author:** Anđelko Prskalo
+- **Advisor:** doc. dr. sc. Marko Đurasević
+- **Institution:** University of Zagreb, Faculty of Electrical Engineering and Computing (FER)
+- **Date:** June 2024 (defended July 9, 2024)
+- **Links:**
+  - FER Repository: https://repozitorij.fer.unizg.hr/object/fer:12676
+  - Persistent URN:NBN (NSK / DABAR): https://urn.nsk.hr/urn:nbn:hr:168:519611 (`urn:nbn:hr:168:519611`)
 
-### Phase 1.1
-- [x] Segment program source code into separate files
-- [x] Add shared memory for game state
-- [x] Separate logic and rendering logic
-- [x] Basic manager program
-- [x] Headless mode (for game)
-- [x] Signal based exiting (manager to game)
+### Citation
+```bibtex
+@thesis{prskalo2024asteroids,
+  author  = {Prskalo, An{\dj}elko},
+  title   = {Razvoj agenta za video igru Asteroids temeljenog na neuronskoj mre{\v{z}}i treniranoj genetskim algoritmom},
+  school  = {University of Zagreb, Faculty of Electrical Engineering and Computing},
+  type    = {Bachelor's thesis},
+  year    = {2024},
+  month   = jun,
+  url     = {https://urn.nsk.hr/urn:nbn:hr:168:519611},
+  note    = {English title: Development of an agent for Asteroids video game based on a neural network trained with a genetic algorithm}
+}
+```
 
-### Phase 1.2
-- [x] Add asteroids
-- [x] Asteroid collision
-- [x] Asteroid movement
-- [x] Add bullets
-- [x] Bullet collision
-- [x] Bullet movement
-
-### Phase 1.3
-- [x] Structure code into more separate files (code had multiple restructurings done already -> skipped)
-- [x] Add game over screen
-- [x] Add score
-- [x] Add time counter
-- [x] Add level counter
-
-### Phase 2.0
-- [x] Neural network architecture model
-- [x] Random agent (random actions)
-
-### Phase 3.0
-- [x] Network serialization and deserialization
-- [x] Management program
-- [x] Creation of initial generation
-- [x] Running multiple agents and games in parallel
-- [x] Fitness function (score, time)
-- [x] Evaluation of agents (score, time, level)
-- [x] Crossover mechanism
-- [x] Mutation mechanism
-- [x] Creating new networks from previous generation
-
-### Optionals 1.1
-- [ ] Add game menu screen
-- [ ] Sprites for player, asteroids and bullets
-- [ ] Add game sound effects
+## License
+This project is licensed under the Apache License 2.0 — see the [LICENSE](LICENSE) file for details.

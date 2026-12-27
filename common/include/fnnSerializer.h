@@ -5,7 +5,7 @@
  * @version 0.2
  * @date 08.05.2024.
  *
- * @copyright All rights reserved (c) 2024
+ * @copyright Copyright (c) 2024, Licensed under the Apache License, Version 2.0
  *
  * Module declares structure and set of functions used for serializing and deserializing feedforward neural network model to custom
  * binary format. All functions have prefix `fnn_`.

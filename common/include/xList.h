@@ -5,7 +5,7 @@
  * @version 0.2
  * @date 19.12.2023.
  *
- * @copyright All rights reserved (c) 2023
+ * @copyright Copyright (c) 2023, Licensed under the Apache License, Version 2.0
  *
  */
 

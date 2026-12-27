@@ -5,7 +5,7 @@
  * @version 0.1
  * @date 19.12.2023.
  *
- * @copyright All rights reserved (c) 2023
+ * @copyright Copyright (c) 2023, Licensed under the Apache License, Version 2.0
  *
  * Module declares dictionary structure and functions for managing it. All functions have prefix `xDictionary_`.
  * Dictionary is implemented as an array of key-value pairs sorted by key in ascending order. Key hash function should be

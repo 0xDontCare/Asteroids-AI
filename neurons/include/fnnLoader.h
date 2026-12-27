@@ -6,7 +6,7 @@
  * @version 0.1
  * @date 08.05.2024.
  *
- * @copyright All rights reserved (c) 2024
+ * @copyright Copyright (c) 2024, Licensed under the Apache License, Version 2.0
  *
  */
 

@@ -5,7 +5,7 @@
  * to xStringWorks module).
  * @version 0.18
  * @date 08.05.2024.
- * @copyright All rights reserved (c) 2024
+ * @copyright Copyright (c) 2024, Licensed under the Apache License, Version 2.0
  *
  * Library implements safer string type and respective functions for C.
  * All functionality from xStringWorks module is remplemented here (with minor

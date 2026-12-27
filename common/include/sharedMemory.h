@@ -5,7 +5,7 @@
  * @version 0.2a
  * @date 08.05.2024.
  *
- * @copyright All rights reserved (c) 2024
+ * @copyright Copyright (c) 2024, Licensed under the Apache License, Version 2.0
  *
  * Module declares structures and functions used for sharing data between game, manager and neural network programs.
  * All functions have prefix `sm_`.

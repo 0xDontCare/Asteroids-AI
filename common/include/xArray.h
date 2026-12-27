@@ -5,7 +5,7 @@
  * @version 0.01a
  * @date 12.05.2024.
  *
- * @copyright All rights reserved (c) 2024
+ * @copyright Copyright (c) 2024, Licensed under the Apache License, Version 2.0
  *
  * Module declares dynamic array structure and functions for managing it. All functions have prefix `xArray_`.
  */
